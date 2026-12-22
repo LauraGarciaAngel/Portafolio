@@ -161,7 +161,7 @@ export default function App() {
           <div className="flex items-center gap-3 shrink-0">
             <a
               href={PROFILE.cvPdfUrl}
-              download="CV-Laura-Garcia-Angel-2026.pdf"
+              download="CV-Full-Stack-Laura.pdf"
               className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold transition-transform duration-150 active:scale-[0.98] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--brand-green)]"
               style={buttonPrimaryStyle}
             >
@@ -247,7 +247,7 @@ export default function App() {
 
             <a
               href={PROFILE.cvPdfUrl}
-              download="CV-Laura-Garcia-Angel-2026.pdf"
+              download="CV-Full-Stack-Laura.pdf"
               onClick={() => setMobileMenuOpen(false)}
               className="flex items-center justify-center gap-2 w-full py-2.5 rounded-lg text-sm font-semibold"
               style={buttonPrimaryStyle}
@@ -375,7 +375,7 @@ export default function App() {
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <a
                   href={PROFILE.cvPdfUrl}
-                  download="CV-Laura-Garcia-Angel-2026.pdf"
+                  download="CV-Full-Stack-Laura.pdf"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-lg text-sm font-semibold transition-transform duration-150 active:scale-[0.98] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--brand-green)]"
                   style={buttonPrimaryStyle}
                 >

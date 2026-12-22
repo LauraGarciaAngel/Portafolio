@@ -51,7 +51,7 @@ export const PROFILE = {
   whatsappUrl: 'https://wa.me/573007390088',
   linkedinUrl: 'https://www.linkedin.com/in/laura-garc%C3%ADa-%C3%A1ngel-a82b1034a',
   githubUrl: 'https://github.com/LauraGarciaAngel',
-  cvPdfUrl: './assets/aistudio/CV_Laura_Garc_a__ngel_-2026_d74c2bd4.pdf',
+  cvPdfUrl: './assets/aistudio/CV-Full-Stack-Laura.pdf',
   portraitUrl: './assets/aistudio/Gemini_Generated_Image_3m723k3m723k3m72_8ebc11ce.jpg',
 };
 
